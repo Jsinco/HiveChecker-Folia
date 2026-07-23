@@ -1,0 +1,13 @@
+diff --git a/dev/hexedhero/hivechecker/utils/VersionHelper.java b/dev/hexedhero/hivechecker/utils/VersionHelper.java
+index 4575d4c..b1e8425 100644
+--- a/dev/hexedhero/hivechecker/utils/VersionHelper.java
++++ b/dev/hexedhero/hivechecker/utils/VersionHelper.java
+@@ -7,7 +7,7 @@ public class VersionHelper {
+    private static final String[] parts = BUKKIT_VERSION.split("-")[0].split("\\.");
+    private static final int MAJOR_VERSION_NUMBER = Integer.parseInt(parts[0]);
+    private static final int MINOR_VERSION_NUMBER = Integer.parseInt(parts[1]);
+-   private static final int PATCH_VERSION_NUMBER = parts.length < 3 ? 0 : Integer.parseInt(parts[2]);
++   private static final int PATCH_VERSION_NUMBER = 11/*parts.length < 3 ? 0 : Integer.parseInt(parts[2])*/; // Luma - Disable version check
+    //private static final boolean IS_PAPER = checkPaper(); // Luma - folia
+ 
+    private VersionHelper() {
